@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Curiosity Lab | History, Science, Technology & Mysteries</title>
+
+    <meta name="description" content="Discover fascinating stories and investigations in history, science, technology and unexplained mysteries. Question everything. Discover more.">
+
+    <meta name="theme-color" content="#101216">
+
+    <!-- SOCIAL SHARING / OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Curiosity Lab">
+    <meta property="og:title" content="The Curiosity Lab | Question Everything. Discover More.">
+    <meta property="og:description" content="Discover fascinating stories and investigations in history, science, technology and unexplained mysteries.">
+    <meta property="og:image" content="images/curiosity-lab-social.png">
+    <meta property="og:image:alt" content="The Curiosity Lab — History, Science, Technology and Mysteries">
+
+    <!-- TWITTER / X SHARING -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The Curiosity Lab">
+    <meta name="twitter:description" content="Question everything. Discover more.">
+    <meta name="twitter:image" content="images/curiosity-lab-social.png">
+
+    <!-- STYLESHEET -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                THE <span>CURIOSITY</span> LAB
+            </a>
+
+            <nav class="main-nav">
+                <a href="#home">Home</a>
+                <a href="#explore">Explore</a>
+                <a href="#about">About</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <p class="eyebrow">WELCOME TO THE CURIOSITY LAB</p>
+
+                <h1>
+                    Question Everything.<br>
+                    <span>Discover More.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Explore the questions that shape our understanding
+                    of the world — from ancient civilisations to the
+                    future of artificial intelligence.
+                </p>
+
+                <a href="#explore" class="primary-button">
+                    Start Exploring
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- FEATURED INVESTIGATION -->
+        <section class="featured-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">THE LATEST INVESTIGATION</p>
+                    <h2>Featured Discovery</h2>
+                </div>
+
+                <article class="featured-story">
+
+                    <div class="featured-image">
+                        <img
+                            src="images/pyramids.jpg"
+                            alt="The Great Pyramid of Giza in Egypt"
+                        >
+                        <span class="image-label">HISTORY</span>
+                    </div>
+
+                    <div class="featured-content">
+
+                        <p class="article-category">ANCIENT CIVILISATIONS</p>
+
+                        <h3>How Were the Egyptian Pyramids Built?</h3>
+
+                        <p>
+                            Thousands of years ago, ancient Egyptians
+                            constructed enormous stone monuments that
+                            continue to challenge our understanding of
+                            engineering and human achievement.
+                        </p>
+
+                        <a href="article.html" class="text-link">
+                            Read the investigation →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- EXPLORE ARTICLES -->
+        <section class="explore-section" id="explore">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">FEED YOUR CURIOSITY</p>
+                    <h2>Explore the Unknown</h2>
+
+                    <p class="section-description">
+                        Discover fascinating ideas across four worlds
+                        of knowledge.
+                    </p>
+                </div>
+
+
+                <!-- SEARCH -->
+                <div class="search-container">
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search discoveries..."
+                        aria-label="Search articles"
+                    >
+
+                </div>
+
+
+                <!-- CATEGORY FILTERS -->
+                <div class="filter-buttons">
+
+                    <button
+                        class="filter-btn active"
+                        data-category="all"
+                        type="button"
+                    >
+                        All
+                    </button>
+
+                    <button
+                        class="filter-btn"
+                        data-category="history"
+                        type="button"
+                    >
+                        History
+                    </button>
+
+                    <button
+                        class="filter-btn"
+                        data-category="science"
+                        type="button"
+                    >
+                        Science
+                    </button>
+
+                    <button
+                        class="filter-btn"
+                        data-category="technology"
+                        type="button"
+                    >
+                        Technology & AI
+                    </button>
+
+                    <button
+                        class="filter-btn"
+                        data-category="mysteries"
+                        type="button"
+                    >
+                        Mysteries
+                    </button>
+
+                </div>
+
+
+                <!-- ARTICLE CARDS -->
+                <div class="article-grid" id="articleCards">
+
+
+                    <!-- HISTORY -->
+                    <article class="article-card" data-category="history">
+
+                        <div class="card-image">
+                            <img
+                                src="images/pyramids.jpg"
+                                alt="The Great Pyramid of Giza"
+                            >
+                        </div>
+
+                        <div class="card-body">
+
+                            <p class="article-category">HISTORY</p>
+
+                            <h3>How Were the Egyptian Pyramids Built?</h3>
+
+                            <p>
+                                Discover the engineering and history
+                                behind one of humanity's greatest monuments.
+                            </p>
+
+                            <a href="article.html" class="text-link">
+                                Read More →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- SCIENCE -->
+                    <article class="article-card" data-category="science">
+
+                        <div class="card-image">
+                            <img
+                                src="images/fulgurite.jpg"
+                                alt="Natural glass formed by lightning striking sand"
+                            >
+                        </div>
+
+                        <div class="card-body">
+
+                            <p class="article-category">SCIENCE</p>
+
+                            <h3>What Happens When Lightning Strikes Sand?</h3>
+
+                            <p>
+                                Discover how an electrical storm can
+                                transform ordinary sand into natural glass.
+                            </p>
+
+                            <a href="science.html" class="read-more">
+                                Read Investigation →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- TECHNOLOGY -->
+                    <article class="article-card" data-category="technology">
+
+                        <div class="card-image">
+                            <img
+                                src="images/ai-thinking.jpg"
+                                alt="Artificial intelligence concept"
+                            >
+                        </div>
+
+                        <div class="card-body">
+
+                            <p class="article-category">TECHNOLOGY & AI</p>
+
+                            <h3>Could Artificial Intelligence Change Our Future?</h3>
+
+                            <p>
+                                Explore how artificial intelligence is
+                                changing the way people live and work.
+                            </p>
+
+                            <a href="technology.html" class="read-more">
+                                Read Investigation →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- MYSTERIES -->
+                    <article class="article-card" data-category="mysteries">
+
+                        <div class="card-image">
+                            <img
+                                src="images/atlantis.jpg"
+                                alt="The legendary lost city of Atlantis"
+                            >
+                        </div>
+
+                        <div class="card-body">
+
+                            <p class="article-category">MYSTERIES</p>
+
+                            <h3>History's Unanswered Questions</h3>
+
+                            <p>
+                                Investigate discoveries and historical
+                                questions that continue to spark curiosity.
+                            </p>
+
+                            <a href="mysteries.html" class="read-more">
+                                Read Investigation →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- NO SEARCH RESULTS -->
+                <p id="noResults" hidden aria-live="polite">
+                    No discoveries found. Try another search.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about-section" id="about">
+            <div class="container about-content">
+
+                <p class="eyebrow">OUR MISSION</p>
+
+                <h2>Curiosity Changes Everything.</h2>
+
+                <p>
+                    The Curiosity Lab is an educational platform
+                    dedicated to exploring the fascinating questions
+                    behind our world.
+
+                    From ancient history and scientific discoveries
+                    to emerging technology and unexplained mysteries,
+                    we believe knowledge should inspire curiosity.
+                </p>
+
+                <p class="about-tagline">
+                    Question everything. Discover more.
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+                THE <span>CURIOSITY</span> LAB
+            </a>
+
+            <p>
+                Question everything. Discover more.
+            </p>
+
+            <p class="copyright">
+                © 2026 The Curiosity Lab. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
